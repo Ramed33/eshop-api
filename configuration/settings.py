@@ -29,15 +29,17 @@ DEBUG = False
 
 ALLOWED_HOSTS = ['.dsc-ideas.cloud', 'localhost']
 
-CSRF_TRUSTED_ORIGINS = ['https://localhost:5173',
-                        'https://eshopapi.dsc-ideas.cloud']
+CSRF_TRUSTED_ORIGINS = ['https://eshopapp.dsc-ideas.cloud',
+                        'https://eshopapi.dsc-ideas.cloud',]
 
 CORS_ALLOWED_ORIGINS = [
+    'https://www.eshopapp.dsc-ideas.cloud',
+    'https://eshopapp.dsc-ideas.cloud',
+    'https://www.eshopapi.dsc-ideas.cloud',
     'https://eshopapi.dsc-ideas.cloud',
-    'https://localhost:5173',
 ]
 
-CORS_ALLOW_ALL_ORIGINS = True  # Solo para probar quitar para produccion
+# CORS_ALLOW_ALL_ORIGINS = True  # Just to test, remove for production
 
 CORS_ALLOW_CREDENTIALS = True
 
